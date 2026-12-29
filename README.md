@@ -35,3 +35,7 @@ Run this from the repository folder in PowerShell, using your own RETUBED path.
 ```
 
 The script uses RETUBED's bundled compiler and writes `dist/WRHCardGuard.dll`. For a numbered local build, pass `-Revision 1` to write the DLL under `dist/local-r1/`.
+
+## Credits
+
+This plugin was created with the help of GPT-6.2 Sol.
