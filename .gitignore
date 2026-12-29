@@ -1,0 +1,8 @@
+dist/
+obj/
+*.dll
+*.pdb
+*.log
+*.cfg
+*.zip
+backups/
